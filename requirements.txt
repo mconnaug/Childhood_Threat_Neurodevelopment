@@ -1,0 +1,9 @@
+# Python packages for the Aim 2 imaging-transcriptomics scripts (python/)
+numpy
+pandas
+scipy
+abagen
+nibabel
+brainspace==0.3.0
+requests
+matplotlib
